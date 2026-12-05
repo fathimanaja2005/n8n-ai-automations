@@ -4,6 +4,13 @@ A contact form that sorts every enquiry by type, records it in a Google Sheet an
 
 <img width="960" alt="n8n workflow canvas" src="https://github.com/user-attachments/assets/4a2b5f50-f533-4023-9c8a-c6bad57ecbf3" />
 
+
+
+https://github.com/user-attachments/assets/2a30fcf4-df21-48c4-a912-e3dbb4d7539d
+
+
+
+
 ## Flow
 
 1. **On form submission:** a hosted n8n form collects full name, email address, inquiry type (sales, support or partnership) and a message.
