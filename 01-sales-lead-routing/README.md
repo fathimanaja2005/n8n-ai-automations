@@ -2,7 +2,7 @@
 
 A contact form that sorts every enquiry by type, records it in a Google Sheet and emails the team an alert for each new lead.
 
-<img width="960" alt="n8n workflow canvas" src="https://github.com/user-attachments/assets/4a2b5f50-f533-4023-9c8a-c6bad57ecbf3" />
+
 
 
 
