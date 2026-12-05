@@ -2,7 +2,7 @@
 
 A contact form that sorts every enquiry by type, records it in a Google Sheet and emails the team an alert for each new lead.
 
-![Workflow canvas](assets/workflow-canvas.png)
+<img width="960" alt="n8n workflow canvas" src="https://github.com/user-attachments/assets/4a2b5f50-f533-4023-9c8a-c6bad57ecbf3" />
 
 ## Flow
 
@@ -28,3 +28,5 @@ A contact form that sorts every enquiry by type, records it in a Google Sheet an
 
       - The alerts are sent from the connected Gmail account. If you send them to that same account, Gmail will not show a notification, so use a second address to see them arrive.
       - Google OAuth in testing mode expires the token after 7 days. Publish the OAuth app to avoid reconnecting.
+
+
